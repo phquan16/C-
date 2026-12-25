@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NgonNguCSharp\\Buoi04CSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C78DCE71-FC4E-4A56-812E-901ABC71028B}|Buoi04CSharp.csproj|d:\\ngonngucsharp\\buoi04csharp\\d01nangcao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78DCE71-FC4E-4A56-812E-901ABC71028B}|Buoi04CSharp.csproj|solutionrelative:d01nangcao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78DCE71-FC4E-4A56-812E-901ABC71028B}|Buoi04CSharp.csproj|d:\\ngonngucsharp\\buoi04csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78DCE71-FC4E-4A56-812E-901ABC71028B}|Buoi04CSharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78DCE71-FC4E-4A56-812E-901ABC71028B}|Buoi04CSharp.csproj|d:\\ngonngucsharp\\buoi04csharp\\b05vandung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78DCE71-FC4E-4A56-812E-901ABC71028B}|Buoi04CSharp.csproj|solutionrelative:b05vandung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "D01NangCao.cs",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi04CSharp\\D01NangCao.cs",
+              "RelativeDocumentMoniker": "D01NangCao.cs",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi04CSharp\\D01NangCao.cs",
+              "RelativeToolTip": "D01NangCao.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:11:02.611Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "B05vandung.cs",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi04CSharp\\B05vandung.cs",
+              "RelativeDocumentMoniker": "B05vandung.cs",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi04CSharp\\B05vandung.cs",
+              "RelativeToolTip": "B05vandung.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:06:36.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi04CSharp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi04CSharp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T19:13:11.526Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

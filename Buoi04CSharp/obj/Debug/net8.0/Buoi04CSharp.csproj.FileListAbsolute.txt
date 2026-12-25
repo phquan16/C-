@@ -1,0 +1,17 @@
+D:\NgonNguCSharp\Buoi04CSharp\bin\Debug\net8.0\Buoi04CSharp.exe
+D:\NgonNguCSharp\Buoi04CSharp\bin\Debug\net8.0\Buoi04CSharp.deps.json
+D:\NgonNguCSharp\Buoi04CSharp\bin\Debug\net8.0\Buoi04CSharp.runtimeconfig.json
+D:\NgonNguCSharp\Buoi04CSharp\bin\Debug\net8.0\Buoi04CSharp.runtimeconfig.dev.json
+D:\NgonNguCSharp\Buoi04CSharp\bin\Debug\net8.0\Buoi04CSharp.dll
+D:\NgonNguCSharp\Buoi04CSharp\bin\Debug\net8.0\Buoi04CSharp.pdb
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.AssemblyInfoInputs.cache
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.AssemblyInfo.cs
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.csproj.CoreCompileInputs.cache
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.sourcelink.json
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.dll
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\refint\Buoi04CSharp.dll
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.pdb
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CSharp.genruntimeconfig.cache
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\ref\Buoi04CSharp.dll
+D:\NgonNguCSharp\Buoi04CSharp\obj\Debug\net8.0\Buoi04CS.817C8C20.Up2Date

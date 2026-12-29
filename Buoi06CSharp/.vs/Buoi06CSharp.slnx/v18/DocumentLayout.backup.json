@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NgonNguCSharp\\Buoi06CSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\bai_tap_nang_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:bai_tap_nang_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\bai_tap_van_dung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:bai_tap_van_dung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\buoi06csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:buoi06csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bai_tap_nang_cao.cs",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_nang_cao.cs",
+              "RelativeDocumentMoniker": "bai_tap_nang_cao.cs",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_nang_cao.cs",
+              "RelativeToolTip": "bai_tap_nang_cao.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T18:19:52.444Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Buoi06CSharp",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\Buoi06CSharp.csproj",
+              "RelativeDocumentMoniker": "Buoi06CSharp.csproj",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\Buoi06CSharp.csproj",
+              "RelativeToolTip": "Buoi06CSharp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-28T17:42:51.782Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Buoi06CSharp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "bai_tap_van_dung.cs",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_van_dung.cs",
+              "RelativeDocumentMoniker": "bai_tap_van_dung.cs",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_van_dung.cs",
+              "RelativeToolTip": "bai_tap_van_dung.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T17:43:12.027Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T17:07:38.141Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

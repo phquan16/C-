@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\NgonNguCSharp\\Buoi06CSharp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\bai_tap_van_dung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:bai_tap_van_dung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\bai_tap_nang_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:bai_tap_nang_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\bai_tap_van_dung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|solutionrelative:bai_tap_van_dung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5398FA51-1A94-4E6F-BC73-79117C496EC2}|Buoi06CSharp.csproj|d:\\ngonngucsharp\\buoi06csharp\\buoi06csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -26,17 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "bai_tap_nang_cao.cs",
               "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_nang_cao.cs",
               "RelativeDocumentMoniker": "bai_tap_nang_cao.cs",
               "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_nang_cao.cs",
               "RelativeToolTip": "bai_tap_nang_cao.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAswBIAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBUAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T18:19:52.444Z",
               "EditorCaption": "",
@@ -58,13 +58,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "bai_tap_van_dung.cs",
               "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_van_dung.cs",
               "RelativeDocumentMoniker": "bai_tap_van_dung.cs",
               "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\bai_tap_van_dung.cs",
               "RelativeToolTip": "bai_tap_van_dung.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAIwAYAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBMAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T17:43:12.027Z",
               "EditorCaption": "",
@@ -72,13 +72,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\NgonNguCSharp\\Buoi06CSharp\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\NgonNguCSharp\\Buoi06CSharp\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABCAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwC4AAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T17:07:38.141Z",
               "EditorCaption": "",
